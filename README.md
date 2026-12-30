@@ -3,7 +3,7 @@
 The website of the Society of Petroleum Engineers (SPE) University of Maiduguri
 (UNIMAID) Student Chapter, Borno State, Nigeria.
 
-**Live site:** https://speunimaidstudentchapter.vercel.app/
+**Live site:** https://speunimaid.vercel.app/
 
 ## About the chapter
 SPE is a voluntary professional body for people across the energy sector,
